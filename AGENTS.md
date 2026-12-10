@@ -2,7 +2,7 @@
 
 ## Purpose
 Writes global and local chat, commands, joins and quits to rotating log files. Endstone plugin `chat_log` (package `endstone_chat_log`), entry point in `pyproject.toml`.
-Live copy runs on Elysium (`/opt/endstone/endstone-chat-log`, editable install) — this repo is the source of truth after 2026-11-30.
+Live copy runs on the Elysium server (editable install) — this repo is the source of truth after 2026-11-30.
 
 ## Structure
 - `src/endstone_chat_log/__init__.py` — plugin class, commands, events
@@ -16,4 +16,4 @@ Live copy runs on Elysium (`/opt/endstone/endstone-chat-log`, editable install) 
 - Never commit server data (db, player files, tokens).
 
 ## Build and release
-`python -m build --wheel` → `dist/*.whl` → GitHub Release asset. Server deploy: backup to `/opt/backup/`, copy sources, restart `endstone.service`, check the log.
+`python -m build --wheel` → `dist/*.whl` → GitHub Release asset. Server deploy: back up, copy sources, restart the server, check the log.
